@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #FFF0F5;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+  color: #D02090;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Cute Pink Gradient Background */
+main {
+  background: linear-gradient(135deg, #FFF0F5 0%, #FFB6C1 50%, #FFC0CB 100%);
+  background-attachment: fixed;
+}
+
+/* Glassmorphism effect for cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 32px 0 rgba(255, 182, 193, 0.2);
+}
+
+/* Soft 3D button */
+.pink-button {
+  background: linear-gradient(to bottom, #FF69B4, #D02090);
+  box-shadow: 0 6px 0 #A01070, 0 12px 20px rgba(208, 32, 144, 0.3);
+  transition: all 0.1s ease;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.pink-button:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #A01070, 0 6px 10px rgba(208, 32, 144, 0.3);
+}
+
+.text-3d {
+  text-shadow: 2px 2px 0px #FFB6C1, 4px 4px 0px rgba(208, 32, 144, 0.2);
+}
+
+.card-3d {
+  background: white;
+  border-bottom: 6px solid #FFB6C1;
+  transition: all 0.2s ease;
+}
+
+.card-3d:hover {
+  transform: translateY(-4px);
+  border-bottom-width: 10px;
+}
+
+.card-3d:active {
+  transform: translateY(2px);
+  border-bottom-width: 4px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.floating {
+  animation: float 3s ease-in-out infinite;
+}
